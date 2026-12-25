@@ -22,11 +22,13 @@
 </header>
 
 <main class="wrap">
-
-  <section class="intro">
-    <div class="title"><img src="icon.png" width="112" height="112" alt=""><h1>Cyberkeys</h1></div>
-    <div class="grid">
-      <p class="lede">An iPhone and iPad keyboard for security, terminal and incident response work.<span>A preview bar above the keys shows what the selected text or current word converts to, such as other number bases, defanged links, and URL, base64, JWT and hex decodings. Tap a result to replace the text. JWT results are read only.</span></p>
+<div class="term">
+    <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>cyberkeys</span></div>
+    <div class="screen">
+      <p class="cmd" aria-hidden="true">cyberkeys --help</p>
+      <h1>Cyberkeys<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="lede">An iPhone and iPad keyboard for security, terminal and incident response work.</p>
+      <p>A preview bar above the keys shows what the selected text or current word converts to, such as other number bases, defanged links, and URL, base64, JWT and hex decodings. Tap a result to replace the text. JWT results are read only.</p>
       <dl class="facts">
         <div><dt>Devices</dt><dd>iPhone and iPad</dd></div>
         <div><dt>Network code</dt><dd>None</dd></div>
@@ -34,27 +36,26 @@
         <div><dt>Made by</dt><dd><a href="https://diego2diego30.github.io/personal/">Diego Ortuondo-Leme</a></dd></div>
       </dl>
     </div>
-  </section>
+  </div>
 
   <section>
-    <div class="section-head"><span class="section-num">1</span><h2>Five modes</h2></div>
-    <ul class="index">
-      <li><span class="num">$_</span><h3>Shell</h3><p>sudo, grep, curl, ssh, nmap, chmod, cat, awk and sed, plus pipes, redirects, chaining, paths and flags.</p></li>
-      <li><span class="num">abc</span><h3>Letters</h3><p>Lowercase QWERTY with no autocorrect. Tap shift twice for caps lock.</p></li>
-      <li><span class="num">{ }</span><h3>Symbols</h3><p>Brackets, straight quotes, backtick, backslash, $( ${ == != -&gt; =&gt; and ::</p></li>
-      <li><span class="num">0x</span><h3>Hex</h3><p>Digits, A to F, 0x, \x, %, ⊕ and keys that rewrite a number to decimal, hex or binary.</p></li>
-      <li><span class="num">IOC</span><h3>Indicators</h3><p>http, hxxp, [://], [.], [@], CVE-, T1, private address prefixes and CIDR suffixes. The defang, refang, base64, URL and hex keys rewrite the selected text or the word before the cursor.</p></li>
+    <h2 aria-label="Five modes">cyberkeys --modes</h2>
+    <ul class="modes">
+      <li><span class="key">$_</span><h3>Shell</h3><p>sudo, grep, curl, ssh, nmap, chmod, cat, awk and sed, plus pipes, redirects, chaining, paths and flags.</p></li>
+      <li><span class="key">abc</span><h3>Letters</h3><p>Lowercase QWERTY with no autocorrect. Tap shift twice for caps lock.</p></li>
+      <li><span class="key">{ }</span><h3>Symbols</h3><p>Brackets, straight quotes, backtick, backslash, $( ${ == != -&gt; =&gt; and ::</p></li>
+      <li><span class="key">0x</span><h3>Hex</h3><p>Digits, A to F, 0x, \x, %, ⊕ and keys that rewrite a number to decimal, hex or binary.</p></li>
+      <li><span class="key">IOC</span><h3>Indicators</h3><p>http, hxxp, [://], [.], [@], CVE-, T1, private address prefixes and CIDR suffixes. The defang, refang, base64, URL and hex keys rewrite the selected text or the word before the cursor.</p></li>
     </ul>
   </section>
 
   <section>
-    <div class="section-head"><span class="section-num">2</span><h2>Screenshots</h2></div>
+    <h2 aria-label="Screenshots">ls screenshots/</h2>
     <div class="shots">
-      <img src="shots/modes.jpg" width="700" height="1518" alt="Cyberkeys shell, letters, symbols and indicator modes" loading="lazy">
-      <img class="half" src="shots/preview-bar.jpg" width="1100" height="1006" alt="The preview bar showing base64, hex, decimal, binary and defanged results" loading="lazy">
+      <figure><img src="shots/modes.jpg" width="700" height="1518" alt="Cyberkeys shell, letters, symbols and indicator modes"><figcaption>Shell, letters, symbols and indicators</figcaption></figure>
+      <figure><img src="shots/preview-bar.jpg" width="1100" height="1006" alt="The preview bar showing base64, hex, decimal, binary and defanged results"><figcaption>The preview bar</figcaption></figure>
     </div>
   </section>
-
 </main>
 
 <footer class="wrap">
